@@ -13,6 +13,7 @@
 * master branch = Latest stable release
 * development branch = Collection branch of features
 * feature branches = All the individual components
+
 feature/{name of feature}
 
 ## 3. Software
