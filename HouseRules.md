@@ -10,9 +10,10 @@
 * Use PascalCase for all variables, functions, methods, classes and basically everything we write
 
 ## 2. Branches
-* Master branch = Latest stable release
-* Develop branch = Collection branch of features
-* Feature branches = All the individual components
+* master branch = Latest stable release
+* development branch = Collection branch of features
+* feature branches = All the individual components
+feature/{name of feature}
 
 ## 3. Software
 * https://dbdiagram.io/
