@@ -8,6 +8,7 @@
 ## 1. General info
 * English for documentation, comments and variable names
 * Use PascalCase for all variables, functions, methods, classes and basically everything we write
+* When adding a feature, add it to unit test to make sure it works
 
 ## 2. Branches
 * master branch = Latest stable release
