@@ -12,3 +12,8 @@
 * Master branch = Latest stable release
 * Develop branch = Collection branch of features
 * Feature branches = All the individual components
+
+## 1. Software
+* https://dbdiagram.io/
+* Gitkraken  / GitLens
+* figma.com
