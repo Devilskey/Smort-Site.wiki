@@ -1,6 +1,7 @@
 # House Rules
 1. [General Info](#general-info)
 1. [Branches](#branches)
+1. [Software](#software)
 
 ---
 
