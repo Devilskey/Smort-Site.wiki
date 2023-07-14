@@ -23,3 +23,5 @@ feature/{name of feature}
 * figma.com
 * Visual Studio
 * Visual Studio Code
+* https://www.cypress.io/
+* https://learn.microsoft.com/en-us/dotnet/core/testing/unit-testing-with-mstest
