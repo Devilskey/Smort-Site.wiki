@@ -4,16 +4,16 @@
 
 ---
 
-1. ## 1. General info
+## 1. General info
 * English for documentation, comments and variable names
 * Use PascalCase for all variables, functions, methods, classes and basically everything we write
 
-1. ## 2. Branches
+## 2. Branches
 * Master branch = Latest stable release
 * Develop branch = Collection branch of features
 * Feature branches = All the individual components
 
-1. ## 3. Software
+## 3. Software
 * https://dbdiagram.io/
 * Gitkraken  / GitLens
 * figma.com
