@@ -2,6 +2,8 @@ Here are all the Designs visible for the API
 
 # Infra Design
 
+the design of the infrastructuur made with simple shapes. Made to know how it will function, in what framework or Language will it be made and how the Application will function.
+
 ## Designs
 
 Design Without Admin panel
