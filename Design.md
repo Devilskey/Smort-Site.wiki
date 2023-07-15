@@ -1,4 +1,51 @@
 
-# Erd
 
 # Infra Design
+
+##Designs
+
+Design Without Admin panel
+
+![Image](https://github.com/Devilskey/TikTok-Site/assets/75372150/11aa090f-1d94-4e58-bd06-96bed31d24b0)
+
+Design With Admin panel
+
+![Image](https://github.com/Devilskey/TikTok-Site/assets/75372150/66b6d1ae-93dd-4a65-bfe8-6ed05c8537e1)
+
+##Context
+
+Parts of the infrastructuur:
+
+- Angular Site (Apache hosting)
+  Description: Main website of the application. It can receive videos from the API and when logged in to an account also upload videos and edit the 
+  account itself.
+
+- Database (Mysql Docker Image)
+  Description: Stores all the data from users and videos.
+
+- API (Asp.net Web API )
+  Description: Main API of the application. It can connect to the database to store data from users or videos. It also needs to Store the videos itself 
+  to the local files. API needs to encrypt user data And also Log all the things the API is doing using Serilog.
+
+- Logging (JSON files)
+  Description: The JSON files where all the logging is stored in that is being logged in the API by Serilog
+
+- Maui app (C# .net)
+  Description: The main android/ iOS Application
+
+- Video Storage (Folder Structure)
+  Description: Folder structure to store all the videos in.
+
+Concept Admin Panel:
+
+- Admin API (Asp.net C#)
+  Description: A second API to make sure the Admin Features are not at the same place as the Users. It can access the api, Database, Video Storage and 
+  the Logging files.
+
+- Admin Control Panel (C# WPF)
+  Description:
+
+Docker images Hosting github or Docker 
+
+# ERD
+
