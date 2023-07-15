@@ -1,8 +1,8 @@
-
+Here are all the Designs visible for the API
 
 # Infra Design
 
-##Designs
+## Designs
 
 Design Without Admin panel
 
@@ -12,7 +12,7 @@ Design With Admin panel
 
 ![Image](https://github.com/Devilskey/TikTok-Site/assets/75372150/66b6d1ae-93dd-4a65-bfe8-6ed05c8537e1)
 
-##Context
+## Context
 
 Parts of the infrastructuur:
 
@@ -20,7 +20,7 @@ Parts of the infrastructuur:
   Description: Main website of the application. It can receive videos from the API and when logged in to an account also upload videos and edit the 
   account itself.
 
-- Database (Mysql Docker Image)
+- Database (MYSQL Docker Image)
   Description: Stores all the data from users and videos.
 
 - API (Asp.net Web API )
@@ -45,7 +45,7 @@ Concept Admin Panel:
 - Admin Control Panel (C# WPF)
   Description:
 
-Docker images Hosting github or Docker 
+Docker images Hosting GitHub or Docker 
 
 # ERD
 
