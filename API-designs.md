@@ -47,7 +47,8 @@ Concept Admin Panel:
 - Admin Control Panel (C# WPF)
   Description:
 
-Docker images Hosting GitHub or Docker 
+Docker images Hosting:
+  GitHub or Docker 
 
 # Active Directory
 
