@@ -1,4 +1,4 @@
-Here are all the Designs visible for the API
+Designs of the application things like an ERD, Infrastructure Design, Active Directory and Flowcharts. 
 
 # Infra designs
 
@@ -49,5 +49,11 @@ Concept Admin Panel:
 
 Docker images Hosting GitHub or Docker 
 
+# Active Directory
+
 # ERD
+
+# Flowcharts
+
+
 
