@@ -50,8 +50,12 @@ Concept Admin Panel:
 Docker images Hosting:
   GitHub or Docker 
 
-# Use-Case Directory
-First version Design
+# Use-Case design
+
+in this design is visible what a user can do when he is logged in not logged in or an administrator. 
+
+* Administrators have the all the rights of someone who is not logged in and someone who is logged in.
+* a person who is logged in can do everything a person who is not logged in can do.
 
 ![image](https://github.com/Devilskey/Smort-Site/assets/75372150/9a309dad-4981-4b52-8136-e308de489c0c)
 
