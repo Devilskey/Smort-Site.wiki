@@ -61,4 +61,6 @@ in this design is visible what a user can do when he is logged in not logged in 
 
 # ERD
 
+![image](https://github.com/Devilskey/Smort-Site/assets/75372150/cf8ab183-5386-4f78-a0a0-2c0553c9da16)
+
 # Flowcharts
