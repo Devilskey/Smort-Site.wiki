@@ -10,7 +10,7 @@ we are going to use the following docker images this project.
 
 When there are docker images of the site and the api they can be added to the docker compose.
 
-```
+```.yml
 version: '3'
 services:
   database:
