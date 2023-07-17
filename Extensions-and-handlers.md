@@ -7,7 +7,7 @@ Scripts containing all extension that have to do with a database.
 
 (Warning not finished yet)
 
-This extension is made for the IApplicationBuilder. it takes a configuration as a parameter. 
+This extension is made for the ``IApplicationBuilder``. it takes a configuration as a parameter. 
 It is used in the Startup.cs file like the following way:
 
 ```csharp
