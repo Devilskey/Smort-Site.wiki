@@ -1,5 +1,21 @@
 # Serilog Extension
 
+Used to add serilog to the api. Is an extension made for ``IServiceCollection`` it gets the configuration from a serilog.json file. 
+it writes a logfile every day and Writes all the logs to the console.
+
+```csharp
+ public static IServiceCollection AddSerilogLogging(this IServiceCollection service, IConfiguration configuration)
+        {
+            Log.Logger = new LoggerConfiguration()
+                .ReadFrom.Configuration(configuration)
+                .WriteTo.Console()
+                .CreateLogger();
+
+            service.AddLogging(options => options.AddSerilog());
+            return service;
+        }
+```
+
 # Database Extension
 Scripts containing all extension that have to do with a database.
 
