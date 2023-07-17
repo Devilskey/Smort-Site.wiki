@@ -63,4 +63,86 @@ in this design is visible what a user can do when he is logged in not logged in 
 
 ![image](https://github.com/Devilskey/Smort-Site/assets/75372150/cf8ab183-5386-4f78-a0a0-2c0553c9da16)
 
+```
+// Use DBML to define your database structure
+// Docs: https://dbml.dbdiagram.io/docs
+
+Table Role {
+  Id integer [primary key]
+  Name varchar
+  Description varchar
+}
+
+Table Users_public {
+  Id integer [primary key]
+  Person_Id integer
+  Username varchar
+  Profile_Picture varchar
+  Created_At DateTime
+  Updated_At DataTime
+  Deleted_At DataTime
+}
+
+Table Users_private {
+  Id integer [primary key]
+  Role_Id varchar
+  Email varchar
+  Password varchar
+  Token varchar
+}
+
+Table Following {
+  User_Id_Followed integer
+  User_Id_Follower integer 
+  Followed_At DataTime
+}
+
+Table Reaction {
+  User_Id integer
+  Video_Id integer
+  Created_At DateTime
+  Updated_At DataTime
+}
+
+
+Table Video {
+  Id integer [primary key]
+  User_Id varchar
+  File_Id integer
+  Title varchar
+  Description varchar
+  Url varchar
+  Created_At DateTime
+  Updated_At DataTime
+  Deleted_At DataTime
+}
+
+Table File {
+  Id integer [primary key]
+  File_Name varchar
+  File_location varchar
+  Created_At DateTime
+  Deleted_At DataTime
+}
+
+
+
+Ref: "Video"."Id" < "Reaction"."Video_Id"
+
+Ref: "File"."Id" < "Video"."File_Id"
+
+Ref: "Users_public"."Id" < "Reaction"."User_Id"
+
+Ref: "Users_public"."Id" < "Following"."User_Id_Followed"
+
+Ref: "Users_public"."Id" < "Following"."User_Id_Follower"
+
+Ref: "Users_public"."Id" < "Video"."User_Id"
+
+Ref: "Users_private"."Id" < "Users_public"."Person_Id"
+
+Ref: "Role"."Id" < "Users_private"."Role_Id"
+
+```
+
 # Flowcharts
