@@ -1,6 +1,36 @@
 # Serilog Extension
 
 # Database Extension
+Scripts containing all extension that have to do with a database.
+
+##Migrate
+
+(Warning not finished yet)
+
+This extension is made for the IApplicationBuilder. it takes a configuration as a parameter. 
+It is used in the Startup.cs file like the following way:
+
+```csharp
+
+         public void Configure(IApplicationBuilder app)
+        {
+            app.UseSwagger();
+            app.UseSwaggerUI();
+
+            app.UseHttpsRedirection();
+
+            // here it is used
+            app.MigrateDatabase(Configuration);
+
+            app.UseRouting();
+            app.UseAuthorization();
+
+            app.UseEndpoints(endpoints =>
+            {
+                endpoints.MapControllers();
+            });
+        }
+```
 
 # Database Handler
 
