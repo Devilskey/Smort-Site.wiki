@@ -1,7 +1,7 @@
 # Serilog Extension
 
-Used to add serilog to the api. Is an extension made for ``IServiceCollection`` it gets the configuration from a serilog.json file. 
-it writes a logfile every day and Writes all the logs to the console.
+Used to add serilog to the api. Is an extension made for `IServiceCollection` it gets the configuration from a serilog.json file.
+It writes a log file every day and writes all the logs to the console.
 
 ```csharp
  public static IServiceCollection AddSerilogLogging(this IServiceCollection service, IConfiguration configuration)
@@ -17,13 +17,14 @@ it writes a logfile every day and Writes all the logs to the console.
 ```
 
 # Database Extension
+
 Scripts containing all extension that have to do with a database.
 
-##Migrate
+## Migrate
 
 (Warning not finished yet)
 
-This extension is made for the ``IApplicationBuilder``. it takes a configuration as a parameter. 
+This extension is made for the `IApplicationBuilder`. it takes a configuration as a parameter.
 It is used in the Startup.cs file like the following way:
 
 ```csharp
@@ -51,15 +52,18 @@ It is used in the Startup.cs file like the following way:
 # Database Handler
 
 The database Handler can be used to do CRUD in the database. It needs 4 envoirment variables.
-* UsernameDb (the username of an account like Jeff)
-* PasswordDb (The password of an account like password)
-* ServerDb  (The server where the database is hosted on like 127.0.0.1)
-* DatabaseName (The name of the database)
+
+- UsernameDb (the username of an account like Jeff)
+- PasswordDb (The password of an account like password)
+- ServerDb (The server where the database is hosted on like 127.0.0.1)
+- DatabaseName (The name of the database)
 
 ## Examples
+
 (These examples are not code from the project)
 
 Select:
+
 ```csharp
         //Create a qeury make sure it has @{name} so that it can be replaced with variable data later
         string query = $"SELECT AdminName, AdminPassword FROM admin WHERE AdminName=@AdminName;";
@@ -79,10 +83,11 @@ Select:
 ```
 
 Delete/Post/Update
+
 ```csharp
         //Create a qeury make sure it has @{name} so that it can be replaced with variable data later
         string query = $"INSERT INTO post( `PostTitle`, `PostContent`, `PostTag`, `thumbnail`) VALUES (@PostTitle, @PostContent, @PostTag, @PostThumbnail);";
-      
+
         //Create a new MySqlCommand and give it the query
         MySqlCommand mysqlCommand = new MySqlCommand();
         mysqlCommand.CommandText = query;
@@ -92,7 +97,7 @@ Delete/Post/Update
         mysqlCommand.Parameters.AddWithValue("@PostContent", postData.PostContent);
         mysqlCommand.Parameters.AddWithValue("@PostTag", postData.PostTag);
         mysqlCommand.Parameters.AddWithValue("@PostThumbnail", postData.thumbnail);
-            
+
         //Create a using like this and call the editDatabase Function
         using (DatabaseMysqlHandler databaseManager = new DatabaseMysqlHandler())
             databaseManager.EditDatabase(mysqlCommand);

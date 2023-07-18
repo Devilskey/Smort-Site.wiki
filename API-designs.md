@@ -1,9 +1,8 @@
-Designs of the application things like an ERD, Infrastructure Design, Active Directory and Flowcharts. 
+Designs of the application things like an ERD, Infrastructure Design, Active Directory and Flowcharts.
 
 # Infra designs
 
 the design of the infrastructuur made with simple shapes. Made to know how it will function, in what framework or Language will it be made and how the Application will function.
-
 
 ## Designs
 
@@ -20,14 +19,14 @@ Design With Admin panel
 Parts of the infrastructuur:
 
 - Angular Site (Apache hosting)
-  Description: Main website of the application. It can receive videos from the API and when logged in to an account also upload videos and edit the 
+  Description: Main website of the application. It can receive videos from the API and when logged in to an account also upload videos and edit the
   account itself.
 
 - Database (MYSQL Docker Image)
   Description: Stores all the data from users and videos.
 
 - API (Asp.net Web API )
-  Description: Main API of the application. It can connect to the database to store data from users or videos. It also needs to Store the videos itself 
+  Description: Main API of the application. It can connect to the database to store data from users or videos. It also needs to Store the videos itself
   to the local files. API needs to encrypt user data And also Log all the things the API is doing using Serilog.
 
 - Logging (JSON files)
@@ -42,21 +41,21 @@ Parts of the infrastructuur:
 Concept Admin Panel:
 
 - Admin API (Asp.net C#)
-  Description: A second API to make sure the Admin Features are not at the same place as the Users. It can access the api, Database, Video Storage and 
+  Description: A second API to make sure the Admin Features are not at the same place as the Users. It can access the api, Database, Video Storage and
   the Logging files.
 
 - Admin Control Panel (C# WPF)
   Description:
 
 Docker images Hosting:
-  GitHub or Docker 
+GitHub or Docker
 
 # Use-Case design
 
-in this design is visible what a user can do when he is logged in not logged in or an administrator. 
+in this design is visible what a user can do when he is logged in not logged in or an administrator.
 
-* Administrators have the all the rights of someone who is not logged in and someone who is logged in.
-* a person who is logged in can do everything a person who is not logged in can do.
+- Administrators have the all the rights of someone who is not logged in and someone who is logged in.
+- a person who is logged in can do everything a person who is not logged in can do.
 
 ![image](https://github.com/Devilskey/Smort-Site/assets/75372150/9a309dad-4981-4b52-8136-e308de489c0c)
 
@@ -94,7 +93,7 @@ Table Users_private {
 
 Table Following {
   User_Id_Followed integer
-  User_Id_Follower integer 
+  User_Id_Follower integer
   Followed_At DataTime
 }
 
