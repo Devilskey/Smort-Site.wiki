@@ -147,3 +147,7 @@ Ref: "Role"."Id" < "Users_private"."Role_Id"
 ```
 
 # Flowcharts
+
+## WIP
+
+![Smort Flowchart](https://github.com/Devilskey/Smort-Site/assets/72048732/c60133f1-c2f8-4002-891d-2050f965465b)
