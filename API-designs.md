@@ -147,6 +147,6 @@ Ref: "Role"."Id" < "Users_private"."Role_Id"
 
 # Flowcharts
 
-## WIP
+Flowchart is missing the search part, will be updated after brainstorming.
 
-![Smort Flowchart](https://github.com/Devilskey/Smort-Site/assets/72048732/c60133f1-c2f8-4002-891d-2050f965465b)
+![Smort Flowchart](https://github.com/Devilskey/Smort-Site/assets/72048732/5bfb6587-0525-44d0-88d5-e0dd13476599)
