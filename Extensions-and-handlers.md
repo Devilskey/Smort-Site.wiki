@@ -49,6 +49,10 @@ It is used in the Startup.cs file like the following way:
         }
 ```
 
+# swagger extension
+
+Used to configure swagger and make it not complain about the jwt token. also use to give it a name and a version number.
+
 # Database Handler
 
 The database Handler can be used to do CRUD in the database. It needs 4 envoirment variables.
@@ -105,3 +109,36 @@ Delete/Post/Update
         //This function works for Delete, Insert into and Update
 
 ```
+
+# Regex Handler
+
+all the functions that need regex are located here Example IsValidEmail:
+
+```csharp
+ public static bool IsValidEmail(string email)
+{
+    string pattern = @"[\w._-]+@[\w]+[\.][\w]{2,}";
+
+     Match m = Regex.Match(email, pattern);
+
+     return m.Success;
+}
+```
+
+# JWT token Handler
+
+Used to generate a JWT token. 
+
+see JWTtokenHandler.cs Script to see how it works.
+
+# Encryption Handler
+
+In this script you can find AES decrypt and encrypt. 
+also you can find the hash and salt function that is used to encrypt passwords.
+
+see EncryptionHandler.cs script to see how it works.
+
+
+
+
+
