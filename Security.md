@@ -5,6 +5,78 @@ https://www.youtube.com/watch?v=mgeuh8k3I4g&t=421s and https://www.youtube.com/w
 Used this documentation to enable the jwt token in swagger gen
 https://ppolyzos.com/2017/10/30/add-jwt-bearer-authorization-to-swagger-and-asp-net-core/
 
+thx Microsoft for the DOCUMENTATION I "FOUND"  
+
 # Hash + salt
 
+For Password encryption we use hash512 with a salt applied to it. You can find all the code for password verify and Hash512 encryption in the encryption handler.
+
+How to use the Hash and salt function
+
+```csharp
+string[] Results = EncryptionHandler.HashAndSaltData("I am a password");
+
+// Result 0 is always the salt
+string salt = Results[0];
+
+// Result 1 is always the hashed password
+string salt = Results[1];
+```
+
 # AES
+
+Used standard AES encryption
+```csharp
+
+       public static AESObject EncryptAES(string data)
+        {
+            AESObject AESEncrypted = new AESObject();
+
+            using (Aes aes = Aes.Create())
+            {
+                AESEncrypted.Iv = Convert.ToBase64String(aes.IV);
+                AESEncrypted.Key = Convert.ToBase64String(aes.Key);
+
+                ICryptoTransform encryptor = aes.CreateEncryptor();
+
+                using (MemoryStream msEncrypt = new MemoryStream())
+                {
+                    using (CryptoStream csEncrypt = new CryptoStream(msEncrypt, encryptor, CryptoStreamMode.Write))
+                    {
+                        using (StreamWriter swEncrypt = new StreamWriter(csEncrypt))
+                        {
+                            swEncrypt.Write(data);
+                        }
+                        AESEncrypted.CipherText = Convert.ToBase64String(msEncrypt.ToArray());
+                    }
+                }
+            }
+
+            return AESEncrypted;
+        }
+        public static string DeCrypteAES(AESObject AesObject)
+        {
+            using (Aes aes = Aes.Create())
+            {
+                aes.Key = Encoding.UTF8.GetBytes(AesObject.Key!);
+                aes.IV = Encoding.UTF8.GetBytes(AesObject.Iv!);
+                byte[] encryptedText = Encoding.UTF8.GetBytes(AesObject.CipherText!);
+
+                ICryptoTransform decryptor = aes.CreateDecryptor(aes.Key, aes.IV);
+
+                using (MemoryStream msDecrypt = new MemoryStream())
+                {
+                    using (CryptoStream csDecrypt = new CryptoStream(msDecrypt, decryptor, CryptoStreamMode.Read))
+                    {
+                        using (StreamReader srDecrypt = new StreamReader(csDecrypt))
+                        {
+
+                            return srDecrypt.ReadToEnd();
+                        }
+                    }
+                }
+            }
+        }
+
+```
+Documentation: https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-7.0
