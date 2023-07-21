@@ -1,3 +1,5 @@
+All the ways we try to secure the api and the data
+
 # JWT Tokens
 Extra Layer of security that was needed. Used the auth after a successful login so that we dont need to create a token system.
 
@@ -81,3 +83,13 @@ Used standard AES encryption
 
 ```
 Documentation: https://learn.microsoft.com/en-us/dotnet/api/system.security.cryptography.aes?view=net-7.0
+
+# Usefull encryption for the future.
+
+If we ever want to change the encryption these are good options. for hash:
+- Bcrypt
+- Argon2
+
+for cipher text
+- s-AES
+- Xchacha2
