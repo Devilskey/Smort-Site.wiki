@@ -53,6 +53,40 @@ It is used in the Startup.cs file like the following way:
 
 Used to configure swagger and make it not complain about the jwt token. also use to give it a name and a version number.
 
+```csharp
+ public static IApplicationBuilder UseSwaggerDocumentation(this IApplicationBuilder app)
+        {
+            app.UseSwagger();
+            app.UseSwaggerUI(config =>
+            {
+                config.SwaggerEndpoint("/swagger/v1.0/swagger.json", "Versioned API v1.0");
+
+                config.DocExpansion(DocExpansion.None);
+            });
+
+            return app;
+        }
+```
+
+
+```csharp
+public static IServiceCollection AddSwaggerSecurityConfiguration(this IServiceCollection services)
+        {
+
+            services.AddSwaggerGen(config =>
+            {
+                config.SwaggerDoc("v1.0", new OpenApiInfo { Title = "Main API v1.0", Version = "v1.0" });
+
+                config.AddSecurityDefinition({NO ACCESS}) ;
+
+                config.AddSecurityRequirement({NO ACCESS}); 
+            });
+
+            return services;
+        }
+```
+
+
 # Database Handler
 
 The database Handler can be used to do CRUD in the database. It needs 4 envoirment variables.
