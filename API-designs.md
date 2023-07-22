@@ -1,6 +1,6 @@
 Designs of the application things like an ERD, Infrastructure Design, Active Directory and Flowcharts.
 
-# Infra designs
+## Infra designs
 
 the design of the infrastructuur made with simple shapes. Made to know how it will function, in what framework or Language will it be made and how the Application will function.
 
@@ -50,7 +50,7 @@ Concept Admin Panel:
 Docker images Hosting:
 GitHub or Docker
 
-# Use-Case design
+## Use-Case design
 
 in this design is visible what a user can do when he is logged in not logged in or an administrator.
 
@@ -59,7 +59,7 @@ in this design is visible what a user can do when he is logged in not logged in 
 
 ![image](https://github.com/Devilskey/Smort-Site/assets/75372150/9a309dad-4981-4b52-8136-e308de489c0c)
 
-# ERD
+## ERD
 
 ![image](https://github.com/Devilskey/Smort-Site/assets/75372150/cf8ab183-5386-4f78-a0a0-2c0553c9da16)
 
@@ -145,7 +145,7 @@ Ref: "Role"."Id" < "Users_private"."Role_Id"
 
 ```
 
-# Flowcharts
+## Flowcharts
 
 Flowchart is missing the search part, will be updated after brainstorming.
 
