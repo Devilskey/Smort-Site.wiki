@@ -61,6 +61,11 @@ in this design is visible what a user can do when he is logged in not logged in 
 
 ## ERD
 
+New Erd
+![image](https://github.com/Devilskey/Smort-Site/assets/75372150/fddf565d-d4d2-43f4-9d98-4e4a0a1aa2d5)
+
+
+Old Erd
 ![image](https://github.com/Devilskey/Smort-Site/assets/75372150/cf8ab183-5386-4f78-a0a0-2c0553c9da16)
 
 ```sql
