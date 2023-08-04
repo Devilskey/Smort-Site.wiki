@@ -122,7 +122,7 @@ returns: string
 
 Location: {Ip/Host}:{Port}/users/UnFollowUser
 
-Type: Delete
+Type: post
 
 body:
 
@@ -132,6 +132,8 @@ body:
   "name": "string"
 }
 ```
+
+returns: int
 
 ## GetUserDataSimpel
 
