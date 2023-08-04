@@ -23,7 +23,7 @@ string[] Results = EncryptionHandler.HashAndSaltData("I am a password");
 string salt = Results[0];
 
 // Result 1 is always the hashed password
-string salt = Results[1];
+string hashedData = Results[1];
 ```
 
 # AES
