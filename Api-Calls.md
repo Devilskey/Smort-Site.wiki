@@ -11,11 +11,23 @@ Location: {Ip/Host}:{Port}/users/DeleteUser
 
 Type: Delete
 
+returns: String
+
 ## GetMyProfile
 
 Location: {Ip/Host}:{Port}/users/GetMyProfile
 
 Type: Get
+
+returns: json
+
+## MyFollowersAmount
+
+Location: {Ip/Host}:{Port}/users/MyFollowersAmount
+
+Type: Get
+
+returns: int
 
 # JSON Body calls
 
@@ -36,6 +48,8 @@ body:
 }
 ```
 
+returns String
+
 ## Login
 
 Location: {Ip/Host}:{Port}/users/Login
@@ -50,6 +64,9 @@ body:
   "password": "string"
 }
 ```
+
+returns JWT token (String)
+
 ## ReportUser
 
 Location: {Ip/Host}:{Port}/users/ReportUser
@@ -64,6 +81,8 @@ body:
   "password": "string"
 }
 ```
+
+returns: string
 
 ## FollowUser
 
@@ -80,7 +99,26 @@ body:
 }
 ```
 
+returns: string
+
 ## UnFollowUser
+
+Location: {Ip/Host}:{Port}/users/UnFollowUser
+
+Type: Delete
+
+body:
+
+```JSON
+{
+  "id": 0,
+  "name": "string"
+}
+```
+
+returns: string
+
+## FollowersAmount
 
 Location: {Ip/Host}:{Port}/users/UnFollowUser
 
@@ -110,6 +148,8 @@ body:
 }
 ```
 
+returns: json (String)
+
 ## GetUserDataProfile
 
 Location: {Ip/Host}:{Port}/users/GetUserDataProfile
@@ -125,6 +165,8 @@ body:
 }
 ```
 
+returns json (String)
+
 # parameter calls
 
 ## ChangePassword
@@ -132,6 +174,8 @@ body:
 Location: {Ip/Host}:{Port}/users/ChangePassword
 
 Type: Put
+
+returns String
 
 Parameter: Password (String)
 
@@ -143,6 +187,8 @@ Type: Put
 
 Parameter: Email(String)
 
+returns String
+
 ## ChangeProfilePicture
 
 Location: {Ip/Host}:{Port}/users/ChangeProfilePicture
@@ -151,6 +197,8 @@ Type: Put
 
 Parameter: Profile picture (Byte[])
 
+returns String
+
 ## ChangeUsername
 
 Location: {Ip/Host}:{Port}/users/ChangeUsername
@@ -158,3 +206,5 @@ Location: {Ip/Host}:{Port}/users/ChangeUsername
 Type: Put
 
 Parameter: Username (string)
+
+returns String
