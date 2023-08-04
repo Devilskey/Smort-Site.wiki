@@ -3,24 +3,19 @@ All calls that the smort api has available.
 
 # No body or Parameters
 
+All these Api calls use the jwt token for the functions.
+
 ## DeleteUser
 
 Location: {Ip/Host}:{Port}/users/DeleteUser
 
-Type: Post
-
-body:
-
-```JSON
-{
-  "email": "string",
-  "password": "string"
-}
-```
+Type: Delete
 
 ## GetMyProfile
 
+Location: {Ip/Host}:{Port}/users/GetMyProfile
 
+Type: Get
 
 # JSON Body calls
 
@@ -82,7 +77,8 @@ body:
 {
   "id": 0,
   "name": "string"
-}```
+}
+```
 
 ## UnFollowUser
 
