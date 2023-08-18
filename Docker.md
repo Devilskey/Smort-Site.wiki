@@ -8,6 +8,7 @@ https://docs.docker.com/desktop/install/windows-install/
 We are going to use the following docker images this project.
 
 - Mysql.
+- ghcr.io/devilskey/smort-api:latest
 
 When there are docker images of the site and the api they can be added to the docker compose.
 
