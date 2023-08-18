@@ -32,4 +32,6 @@ services:
     restart: always
 ```
 
+when the api launches for the first time it gives 3 errors. Reasons are: Cannot connect to the database. BlackList.json is not found. when container is deleted the blacklist.json is removed. 
+
 (‼️ list wil be updated)
