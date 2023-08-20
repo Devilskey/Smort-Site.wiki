@@ -5,6 +5,22 @@ All calls that the smort api has available.
 
 All these Api calls use the jwt token for the functions.
 
+## GetVideoList
+
+Location: {Ip/Host}:{Port}/Video/GetVideoList
+
+Type: Get
+
+returns: Json
+
+## GetOneVideo
+
+Location: {Ip/Host}:{Port}/Video/GetVideoList
+
+Type: Get
+
+returns: Json
+
 ## DeleteUser
 
 Location: {Ip/Host}:{Port}/users/DeleteUser
@@ -30,6 +46,23 @@ Type: Get
 returns: int
 
 # JSON Body calls
+
+## UploadVideo
+
+Location: {Ip/Host}:{Port}/Videos/UploadVideo 
+
+Type: Post
+
+body:
+
+```JSON
+{
+  "fileName": "string",
+  "mediaData": "string",
+  "title": "string",
+  "description": "string"
+}
+```
 
 ## CreateAccount
 
@@ -210,3 +243,24 @@ Type: Put
 Parameter: Username (string)
 
 returns String
+
+## GetVideo
+
+Location: {Ip/Host}:{Port}/Video/GetVideo
+
+Type: Get
+
+Parameter: VideoId (int)
+
+returns: Json
+
+
+## GetVideo
+
+Location: {Ip/Host}:{Port}/Video/DeleteVideo
+
+Type: Delete
+
+Parameter: VideoId (int)
+
+returns: null
